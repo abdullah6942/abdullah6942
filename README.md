@@ -1,12 +1,13 @@
-## 👋 Hey, I am Muhammad Haider 
-I'm a 22-year-old data science aficionado hailing from the vibrant city of Islamabad, Pakistan. 🌆 Armed with a love for all things data and artificial intelligence, I'm on a mission to conquer the world of analytics with my scientific prowess. 👨🏼‍💻
+## 👋 Hey, I am Abdullah Nadeem  
+I'm a passionate learner and tech enthusiast from Pakistan 🇵🇰. With a strong interest in **Data Science, Artificial Intelligence, Automation, and Cloud Technologies**, I love building projects that solve real-world problems. 👨🏼‍💻  
 
 <div align="center">
-    <img src="https://komarev.com/ghpvc/?username=muhammadhaider02&&style=flat-square" align="center" />
+    <img src="https://komarev.com/ghpvc/?username=abdullah6942&&style=flat-square" align="center" />
 </div>
 
 ## 🌐 Connect with Me  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammadhaider02/) [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadhaiderakbar@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-nadeem-5z6101a1)  
+[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullahnadeem101019@gmail.com)
 
 ## 🛠️ Languages & Tools   
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) 
@@ -50,9 +51,9 @@ I'm a 22-year-old data science aficionado hailing from the vibrant city of Islam
 ![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&logo=d3.js&logoColor=white)
 
 ## 📊 GitHub Stats  
-![](https://github-readme-stats.vercel.app/api?username=muhammadhaider02&theme=merko&hide_border=false&include_all_commits=true&count_private=true)  
-![](https://github-readme-streak-stats.herokuapp.com/?user=muhammadhaider02&theme=merko&hide_border=false)  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadhaider02&theme=merko&hide_border=false&layout=compact)  
+![](https://github-readme-stats.vercel.app/api?username=abdullah6942&theme=merko&hide_border=false&include_all_commits=true&count_private=true)  
+![](https://github-readme-streak-stats.herokuapp.com/?user=abdullah6942&theme=merko&hide_border=false)  
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=abdullah6942&theme=merko&hide_border=false&layout=compact)  
 
 ##
 <br>
