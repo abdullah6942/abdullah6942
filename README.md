@@ -58,5 +58,7 @@ I'm a passionate learner and tech enthusiast from Pakistan 🇵🇰. With a stro
 ##
 <br>
 <div align="center">
-    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&pause=1000&color=EBD665&center=true&width=435&lines=Sky+is+not+the+limit!+%F0%9F%9A%80" alt="Typing SVG" /></a>
+    <a href="https://git.io/typing-svg">
+        <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&pause=1000&color=EBD665&center=true&width=900&lines=I+refine+the+code,+and+somewhere+in+it,+I+refine+myself+too." alt="Typing SVG" />
+    </a>
 </div>
