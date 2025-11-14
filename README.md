@@ -1,5 +1,5 @@
 ## 👋 Hey, I am Abdullah Nadeem  
-I'm a passionate learner and tech enthusiast from Pakistan 🇵🇰. With a strong interest in **Data Science, Artificial Intelligence, Automation, and Cloud Technologies**, I love building projects that solve real-world problems. 👨🏼‍💻  
+I'm a passionate learner and tech enthusiast from Pakistan 🇵🇰. With a strong interest in **Data Science, Data Analytics, AI/ML, Automations, and Cloud Technologies**, I love building projects that solve real-world problems. 👨🏼‍💻  
 
 <div align="center">
     <img src="https://komarev.com/ghpvc/?username=abdullah6942&&style=flat-square" align="center" />
