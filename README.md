@@ -25,7 +25,6 @@ I'm an AI Automation Engineer at [RecruitingNOW](https://recruiting-now.de). I a
 | **[Campaign Approval Platform](https://abdullahnadeem.dev/projects/smk-campaign-approval-tool)** | Takes social media campaigns from draft to go-live with a state machine, three roles, German and English, magic-link emails and deadline escalation. | Next.js · Prisma · Supabase · Resend |
 | **[Recruvia](https://recruvia.live)** | An AI recruitment platform: semantic resume screening, voice AI interviews (Mistral + Pinecone RAG) and in-browser proctoring. Final-year project, built by a team of three. | Next.js · Python · Supabase · TensorFlow.js |
 | **[FormVerse](https://github.com/abdullah6942/FormVerse)** | A research agent. A conversational intake leads to adaptive forms, then a multi-tool research loop, then a cited report. | Next.js 15 · Mastra · OpenAI · Redis |
-| **[abdullahnadeem.dev](https://github.com/abdullah6942/Abdullah-Nadeem-Portfolio)** | My portfolio, with structured data, dynamic OG images and `llms.txt` so AI answer engines can read it. | Next.js 16 · Tailwind v4 · Motion |
 
 Client work stays in private repositories. The case studies are on [abdullahnadeem.dev/projects](https://abdullahnadeem.dev/projects).
 
